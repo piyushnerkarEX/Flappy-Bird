@@ -95,8 +95,8 @@ If you want to try the game, check the latest build under:
 If you want to discuss Unity, VR development, or game dev in general:
 
 **Piyush**  
-GitHub: https://github.com/yourusername  
-Email: your-email@example.com  
+GitHub: https://github.com/piyushnerkarEX 
+Email: piyushnerkar99@gmail.com 
 
 ---
 
